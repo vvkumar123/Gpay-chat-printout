@@ -1,0 +1,5 @@
+{
+  "name": "A4 Page Slicer",
+  "description": "Upload a long scrolling screenshot and slice it into multiple A-4 sized pages for easy printing.",
+  "requestFramePermissions": []
+}
